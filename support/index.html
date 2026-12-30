@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7fbff" />
+    <meta name="description" content="Piclume is an AI photo editor for enhancing, removing, restyling, and transforming images." />
+    <title>Piclume — Imagine more from every photo</title>
+    <link rel="icon" href="assets/logo.webp" />
+    <link rel="stylesheet" href="styles.css?v=storybook" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="#top" aria-label="Piclume home">
+          <img class="brand-logo" src="assets/logo.webp" alt="" />
+          <span>Piclume</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+          <span></span><span></span>
+          <span class="sr-only">Toggle navigation</span>
+        </button>
+        <nav class="site-nav" id="site-nav" data-site-nav aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#showcase">Showcase</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="privacy_policy.html">Privacy</a>
+          <a class="nav-cta" href="mailto:photomgi.ai@gmail.com">Contact us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="top">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> AI photo studio, made simple</p>
+          <h1>Everyday photos.<br><em>Extraordinary detail.</em></h1>
+          <p class="hero-intro">Bring out fine details, clear away distractions, or turn a favorite portrait into an illustration with Piclume.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#features">Explore tools <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#showcase">View gallery</a>
+          </div>
+          <div class="trust-row" aria-label="Product highlights">
+            <span>Photo-first workflow</span>
+            <span>Simple controls</span>
+            <span>Made for mobile</span>
+          </div>
+        </div>
+
+        <div class="cover">
+          <img id="cover-photo" src="assets/blossom.webp?v=natural2" alt="Blonde woman laughing in the sunshine" fetchpriority="high">
+          <div class="cover-picks" role="group" aria-label="Choose a portrait">
+            <button aria-pressed="true" data-label="Enhance"><img src="assets/blossom.webp?v=natural2" alt="Blonde woman laughing in the sunshine"></button>
+            <button aria-pressed="false" data-label="Change BG"><img src="assets/meadow.webp?v=natural2" alt="Windswept portrait in a lavender field"></button>
+            <button aria-pressed="false" data-label="AI Filter"><img src="assets/illustration.webp?v=storybook" alt="Storybook portrait with a cream puppy"></button>
+          </div>
+          <span class="cover-label" aria-live="polite" translate="no">Enhance</span>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Piclume capabilities">
+        <div class="ticker-track">
+          <span translate="no">Enhance</span><i>✦</i><span>Object Remover</span><i>✦</i><span>Remove Text</span><i>✦</i><span translate="no">Change BG</span><i>✦</i><span translate="no">AI Filter</span>
+        </div>
+      </section>
+
+      <section class="section features" id="features">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span></span> A toolkit that stays out of your way</p>
+          <h2>Everything your photos need.<br /><em>Nothing they don’t.</em></h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-large reveal">
+            <div class="feature-copy">
+              <span class="feature-number">01</span>
+              <h3 translate="no">Enhance</h3>
+              <p>Recover clarity in soft or low-quality images and compare the result at a glance.</p>
+              <span class="feature-chip">Drag to compare</span>
+            </div>
+            <div class="feature-visual enhance-visual">
+              <div class="demo enhance"><img loading="lazy" src="assets/blossom.webp?v=natural2" alt="Soft portrait compared with sharper eyes and sweater detail"><div class="original"><img loading="lazy" src="assets/blossom.webp?v=natural2" alt=""></div><span class="divider"></span><span class="tag">Before</span><span class="tag end">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare enhance before and after"></div>
+            </div>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-copy">
+              <span class="feature-number">02</span>
+              <h3>Remove Text</h3>
+              <p>Remove unwanted text while keeping the photo underneath looking natural.</p>
+            </div>
+            <div class="pair"><div class="sample"><img loading="lazy" src="assets/tulips.webp?v=natural2" alt=""><span class="tag">Before</span><b class="stamp">SUMMER ’26</b></div><div class="sample"><img loading="lazy" src="assets/tulips.webp?v=natural2" alt="Travel photo with the date stamp removed"><span class="tag">After</span></div></div>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-copy">
+              <span class="feature-number">03</span>
+              <h3>Object Remover</h3>
+              <p>Clear away distractions, unwanted people, text, or clutter with a quick selection.</p>
+            </div>
+            <div class="pair"><div class="sample"><img loading="lazy" src="assets/terrace.webp" alt=""><span class="tag">Before</span></div><div class="sample"><img loading="lazy" src="assets/vista.webp" alt="Traffic cone removed from the seaside portrait"><span class="tag">After</span></div></div>
+          </article>
+          <article class="feature-card feature-wide reveal">
+            <div class="feature-copy">
+              <span class="feature-number">04 — 05</span>
+              <h3>More ways to make it yours</h3>
+              <p>Sharpen details, change the background, or turn your portrait into a storybook illustration.</p>
+              <div class="mini-features">
+                <span translate="no">Enhance</span><span translate="no">Change BG</span><span translate="no">AI Filter</span>
+              </div>
+            </div>
+            <div class="triptych">
+              <figure><img loading="lazy" src="assets/train.webp?v=natural2" alt="A traveler looking out of a train window"><figcaption translate="no">Enhance</figcaption></figure>
+              <figure><img loading="lazy" src="assets/meadow.webp?v=natural2" alt="A new lavender field backdrop"><figcaption translate="no">Change BG</figcaption></figure>
+              <figure><img loading="lazy" src="assets/illustration.webp?v=storybook" alt="Painted portrait of a woman cuddling a fluffy puppy"><figcaption translate="no">AI Filter</figcaption></figure>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase-section" id="showcase">
+        <div class="section showcase-shell">
+          <div class="showcase-copy reveal">
+            <p class="eyebrow eyebrow-light"><span></span> Your idea, in a new light</p>
+            <h2>Portraits in<br />a new light.</h2>
+            <p>Compare the original with AI Filter, or drag the slider in Change BG and Enhance to see what changes. Images are AI-generated examples.</p>
+            <div class="showcase-tabs" role="tablist" aria-label="Showcase examples">
+              <button class="showcase-tab is-active" type="button" data-shot="style" aria-selected="true" translate="no">AI Filter</button>
+              <button class="showcase-tab" type="button" data-shot="cutout" aria-selected="false" translate="no">Change BG</button>
+              <button class="showcase-tab" type="button" data-shot="upscale" aria-selected="false" translate="no">Enhance</button>
+            </div>
+          </div>
+          <div class="showcase-canvas reveal">
+            <span class="canvas-caption">PICLUME / AI FILTER</span>
+            <div class="examples"><div class="demo toon">
+                <figure><img loading="lazy" src="assets/cyclist.webp?v=natural2" alt="Original portrait in a red sweater"><figcaption>Original</figcaption></figure>
+                <figure><img loading="lazy" src="assets/illustration.webp?v=storybook" alt="Gouache illustration of the same woman with a cream puppy"><figcaption translate="no">AI Filter</figcaption></figure>
+              </div><div class="demo cutout" hidden><img loading="lazy" src="assets/meadow.webp?v=natural2" alt="Windswept portrait moved from the coast to a sunset meadow"><div class="original"><img loading="lazy" src="assets/coast.webp?v=natural2" alt=""></div><span class="divider"></span><span class="tag end">After</span><input type="range" min="0" max="100" value="0" aria-label="Compare Change BG before and after"></div><div class="demo upscale" hidden><img loading="lazy" src="assets/train.webp?v=natural2" alt="Low resolution portrait compared with a high resolution version"><div class="original"><img src="assets/train.webp?v=natural2" alt=""><canvas width="110" height="147"></canvas></div><span class="divider"></span><span class="tag end">After</span><input type="range" min="0" max="100" value="0" aria-label="Compare Enhance before and after"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process" id="how-it-works">
+        <div class="section-heading process-heading reveal">
+          <p class="eyebrow"><span></span> From photo to finished</p>
+          <h2>Three small steps.<br /><em>One big difference.</em></h2>
+        </div>
+        <ol class="process-grid">
+          <li class="reveal"><span>1</span><div><h3>Choose a photo</h3><p>Start with a portrait, travel shot, product image, or everyday memory.</p></div></li>
+          <li class="reveal"><span>2</span><div><h3>Pick your tool</h3><p>Sharpen details, remove an object, or change the background.</p></div></li>
+          <li class="reveal"><span>3</span><div><h3>Save your result</h3><p>Review the edit and keep the version that feels right to you.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="section closing reveal">
+        <div>
+          <p class="eyebrow eyebrow-light"><span></span> Create your next favorite image</p>
+          <h2>See more in every photo.</h2>
+        </div>
+        <a class="button button-white" href="mailto:photomgi.ai@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="support">
+      <div class="footer-main">
+        <a class="brand" href="#top"><img class="brand-logo" src="assets/logo.webp" alt="" /><span>Piclume</span></a>
+        <p>Focused AI photo tools for everyday creativity.</p>
+      </div>
+      <nav aria-label="Product links"><h3>Product</h3><a href="#features">Features</a><a href="#showcase">Showcase</a><a href="#how-it-works">How it works</a></nav>
+      <nav aria-label="Legal links"><h3>Legal</h3><a href="privacy_policy.html">Privacy Policy</a><a href="term_of_service.html">Terms of Use</a></nav>
+      <nav aria-label="Support links"><h3>Support</h3><a href="mailto:photomgi.ai@gmail.com">Contact us</a><a href="mailto:photomgi.ai@gmail.com">photomgi.ai@gmail.com</a></nav>
+      <p class="footer-bottom">© <span data-year></span> Piclume. All rights reserved.</p>
+    </footer>
+    <script src="script.js?v=split8"></script>
+  </body>
+</html>
+
