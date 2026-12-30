@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f7fbff" />
     <meta name="description" content="Piclume is an AI photo editor for enhancing, removing, restyling, and transforming images." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" media="print" onload="this.media='all'">
     <title>Piclume — Imagine more from every photo</title>
     <link rel="icon" href="../assets/logo.webp" />
-    <link rel="stylesheet" href="styles.css?v=storybook" />
+    <link rel="stylesheet" href="styles.css?v=fast1" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -49,11 +51,11 @@
         </div>
 
         <div class="cover">
-          <img id="cover-photo" src="../assets/blossom.webp?v=natural2" alt="Blonde woman laughing in the sunshine" fetchpriority="high">
+          <img id="cover-photo" src="p-blossom.webp" alt="Blonde woman laughing in the sunshine" srcset="p-blossom.webp 896w, l-blossom.webp 1280w" sizes="(max-width:680px) 95vw, (max-width:980px) 650px, min(49vw,570px)" fetchpriority="high">
           <div class="cover-picks" role="group" aria-label="Choose a portrait">
-            <button aria-pressed="true" data-label="Enhance"><img src="../assets/blossom.webp?v=natural2" alt="Blonde woman laughing in the sunshine"></button>
-            <button aria-pressed="false" data-label="Change BG"><img src="../assets/meadow.webp?v=natural2" alt="Windswept portrait in a lavender field"></button>
-            <button aria-pressed="false" data-label="AI Filter"><img src="../assets/illustration.webp?v=storybook" alt="Storybook portrait with a cream puppy"></button>
+            <button aria-pressed="true" data-label="Enhance"><img data-cover="blossom" src="t-blossom.webp" alt="Blonde woman laughing in the sunshine"></button>
+            <button aria-pressed="false" data-label="Change BG"><img data-cover="meadow" src="t-meadow.webp" alt="Windswept portrait in a lavender field"></button>
+            <button aria-pressed="false" data-label="AI Filter"><img data-cover="illustration" src="t-illustration.webp" alt="Storybook portrait with a cream puppy"></button>
           </div>
           <span class="cover-label" aria-live="polite" translate="no">Enhance</span>
         </div>
@@ -79,7 +81,7 @@
               <span class="feature-chip">Drag to compare</span>
             </div>
             <div class="feature-visual enhance-visual">
-              <div class="demo enhance"><img loading="lazy" src="../assets/blossom.webp?v=natural2" alt="Soft portrait compared with sharper eyes and sweater detail"><div class="original"><img loading="lazy" src="../assets/blossom.webp?v=natural2" alt=""></div><span class="divider"></span><span class="tag">Before</span><span class="tag end">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare enhance before and after"></div>
+              <div class="demo enhance"><img decoding="async" data-full="../assets/blossom.webp?v=natural2" loading="lazy" src="p-blossom.webp" alt="Soft portrait compared with sharper eyes and sweater detail"><div class="original"><img decoding="async" data-full="../assets/blossom.webp?v=natural2" loading="lazy" src="p-blossom.webp" alt=""></div><span class="divider"></span><span class="tag">Before</span><span class="tag end">After</span><input type="range" min="0" max="100" value="50" aria-label="Compare enhance before and after"></div>
             </div>
           </article>
           <article class="feature-card reveal">
@@ -88,7 +90,7 @@
               <h3>Remove Text</h3>
               <p>Remove unwanted text while keeping the photo underneath looking natural.</p>
             </div>
-            <div class="pair"><div class="sample"><img loading="lazy" src="../assets/tulips.webp?v=natural2" alt=""><span class="tag">Before</span><b class="stamp">SUMMER ’26</b></div><div class="sample"><img loading="lazy" src="../assets/tulips.webp?v=natural2" alt="Travel photo with the date stamp removed"><span class="tag">After</span></div></div>
+            <div class="pair"><div class="sample"><img decoding="async" data-full="../assets/tulips.webp?v=natural2" loading="lazy" src="p-tulips.webp" alt=""><span class="tag">Before</span><b class="stamp">SUMMER ’26</b></div><div class="sample"><img decoding="async" data-full="../assets/tulips.webp?v=natural2" loading="lazy" src="p-tulips.webp" alt="Travel photo with the date stamp removed"><span class="tag">After</span></div></div>
           </article>
           <article class="feature-card reveal">
             <div class="feature-copy">
@@ -96,7 +98,7 @@
               <h3>Object Remover</h3>
               <p>Clear away distractions, unwanted people, text, or clutter with a quick selection.</p>
             </div>
-            <div class="pair"><div class="sample"><img loading="lazy" src="../assets/terrace.webp" alt=""><span class="tag">Before</span></div><div class="sample"><img loading="lazy" src="../assets/vista.webp" alt="Traffic cone removed from the seaside portrait"><span class="tag">After</span></div></div>
+            <div class="pair"><div class="sample"><img decoding="async" data-full="../assets/terrace.webp" loading="lazy" src="p-terrace.webp" alt=""><span class="tag">Before</span></div><div class="sample"><img decoding="async" data-full="../assets/vista.webp" loading="lazy" src="p-vista.webp" alt="Traffic cone removed from the seaside portrait"><span class="tag">After</span></div></div>
           </article>
           <article class="feature-card feature-wide reveal">
             <div class="feature-copy">
@@ -108,9 +110,9 @@
               </div>
             </div>
             <div class="triptych">
-              <figure><img loading="lazy" src="../assets/train.webp?v=natural2" alt="A traveler looking out of a train window"><figcaption translate="no">Enhance</figcaption></figure>
-              <figure><img loading="lazy" src="../assets/meadow.webp?v=natural2" alt="A new lavender field backdrop"><figcaption translate="no">Change BG</figcaption></figure>
-              <figure><img loading="lazy" src="../assets/illustration.webp?v=storybook" alt="Painted portrait of a woman cuddling a fluffy puppy"><figcaption translate="no">AI Filter</figcaption></figure>
+              <figure><img decoding="async" data-full="../assets/train.webp?v=natural2" loading="lazy" src="p-train.webp" alt="A traveler looking out of a train window"><figcaption translate="no">Enhance</figcaption></figure>
+              <figure><img decoding="async" data-full="../assets/meadow.webp?v=natural2" loading="lazy" src="p-meadow.webp" alt="A new lavender field backdrop"><figcaption translate="no">Change BG</figcaption></figure>
+              <figure><img decoding="async" data-full="../assets/illustration.webp?v=storybook" loading="lazy" src="p-illustration.webp" alt="Painted portrait of a woman cuddling a fluffy puppy"><figcaption translate="no">AI Filter</figcaption></figure>
             </div>
           </article>
         </div>
@@ -131,9 +133,9 @@
           <div class="showcase-canvas reveal">
             <span class="canvas-caption">PICLUME / AI FILTER</span>
             <div class="examples"><div class="demo toon">
-                <figure><img loading="lazy" src="../assets/cyclist.webp?v=natural2" alt="Original portrait in a red sweater"><figcaption>Original</figcaption></figure>
-                <figure><img loading="lazy" src="../assets/illustration.webp?v=storybook" alt="Gouache illustration of the same woman with a cream puppy"><figcaption translate="no">AI Filter</figcaption></figure>
-              </div><div class="demo cutout" hidden><img loading="lazy" src="../assets/meadow.webp?v=natural2" alt="Windswept portrait moved from the coast to a sunset meadow"><div class="original"><img loading="lazy" src="../assets/coast.webp?v=natural2" alt=""></div><span class="divider"></span><span class="tag end">After</span><input type="range" min="0" max="100" value="0" aria-label="Compare Change BG before and after"></div><div class="demo upscale" hidden><img loading="lazy" src="../assets/train.webp?v=natural2" alt="Low resolution portrait compared with a high resolution version"><div class="original"><img src="../assets/train.webp?v=natural2" alt=""><canvas width="110" height="147"></canvas></div><span class="divider"></span><span class="tag end">After</span><input type="range" min="0" max="100" value="0" aria-label="Compare Enhance before and after"></div></div>
+                <figure><img decoding="async" data-full="../assets/cyclist.webp?v=natural2" loading="lazy" src="p-cyclist.webp" alt="Original portrait in a red sweater"><figcaption>Original</figcaption></figure>
+                <figure><img decoding="async" data-full="../assets/illustration.webp?v=storybook" loading="lazy" src="p-illustration.webp" alt="Gouache illustration of the same woman with a cream puppy"><figcaption translate="no">AI Filter</figcaption></figure>
+              </div><div class="demo cutout" hidden><img decoding="async" data-full="../assets/meadow.webp?v=natural2" loading="lazy" src="p-meadow.webp" alt="Windswept portrait moved from the coast to a sunset meadow"><div class="original"><img decoding="async" data-full="../assets/coast.webp?v=natural2" loading="lazy" src="p-coast.webp" alt=""></div><span class="divider"></span><span class="tag end">After</span><input type="range" min="0" max="100" value="0" aria-label="Compare Change BG before and after"></div><div class="demo upscale" hidden><img decoding="async" data-full="../assets/train.webp?v=natural2" loading="lazy" src="p-train.webp" alt="Low resolution portrait compared with a high resolution version"><div class="original"><img decoding="async" data-full="../assets/train.webp?v=natural2" loading="lazy" src="p-train.webp" alt=""><canvas width="110" height="147"></canvas></div><span class="divider"></span><span class="tag end">After</span><input type="range" min="0" max="100" value="0" aria-label="Compare Enhance before and after"></div></div>
           </div>
         </div>
       </section>
@@ -169,7 +171,7 @@
       <nav aria-label="Support links"><h3>Support</h3><a href="mailto:photomgi.ai@gmail.com">Contact us</a><a href="mailto:photomgi.ai@gmail.com">photomgi.ai@gmail.com</a></nav>
       <p class="footer-bottom">© <span data-year></span> Piclume. All rights reserved.</p>
     </footer>
-    <script src="script.js?v=split8"></script>
+    <script src="script.js?v=fast1"></script>
   </body>
 </html>
 

@@ -51,7 +51,9 @@ const picks = document.querySelectorAll('.cover-picks button');
 const cover = document.getElementById('cover-photo');
 picks.forEach(button => button.addEventListener('click', () => {
   const thumb = button.querySelector('img');
-  cover.src = thumb.src;
+  const name = thumb.dataset.cover;
+  cover.srcset = `p-${name}.webp 896w, l-${name}.webp 1280w`;
+  cover.src = `p-${name}.webp`;
   cover.alt = thumb.alt;
   document.querySelector('.cover-label').textContent = button.dataset.label;
   picks.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
@@ -73,7 +75,13 @@ document.querySelectorAll('.triptych figure, .toon figure').forEach(figure => {
   figure.append(button);
   button.onclick = () => {
     const detail = zoom.querySelector('img');
-    detail.src = photo.src;
+    detail.src = photo.currentSrc || photo.src;
+    const original = new Image();
+    original.onload = () => {
+      if (zoom.open && detail.dataset.full === photo.dataset.full) detail.src = original.src;
+    };
+    detail.dataset.full = photo.dataset.full;
+    original.src = photo.dataset.full;
     detail.alt = photo.alt;
     zoom.setAttribute('aria-label', photo.alt);
     zoom.showModal();
